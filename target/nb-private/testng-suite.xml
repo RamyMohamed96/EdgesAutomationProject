@@ -1,0 +1,33 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="DefaultSuite">
+    <test name="AutomationExerciseTests">
+        <classes>
+            <class name="tests.TC01_RegisterUser"/>
+            <class name="tests.TC02_LoginUserWithCorrectEmailAndPassword"/>
+            <class name="tests.TC03_LoginUserWithIncorrectEmailAndPassword"/>
+            <class name="tests.TC04_LogoutUser"/>
+            <class name="tests.TC05_RegisterUserWithExistingEmail"/>
+            <class name="tests.TC06_ContactUsForm"/>
+            <class name="tests.TC07_VerifyTestCasesPage"/>
+            <class name="tests.TC08_VerifyAllProductsAndProductDetailPage"/>
+            <class name="tests.TC09_SearchProduct"/>
+            <class name="tests.TC10_VerifySubscriptionInHomePage"/>
+            <class name="tests.TC11_VerifySubscriptionInCartPage"/>
+            <class name="tests.TC12_AddProductsInCart"/>
+            <class name="tests.TC13_VerifyProductQuantityInCart"/>
+            <class name="tests.TC14_PlaceOrderRegisterWhileCheckout"/>
+            <class name="tests.TC15_PlaceOrderRegisterBeforeCheckout"/>
+            <class name="tests.TC16_PlaceOrderLoginBeforeCheckout"/>
+            <class name="tests.TC17_RemoveProductsFromCart"/>
+            <class name="tests.TC18_ViewCategoryProducts"/>
+            <class name="tests.TC19_ViewAndCartBrandProducts"/>
+            <class name="tests.TC20_SearchProductsAndVerifyCartAfterLogin"/>
+            <class name="tests.TC21_AddReviewOnProduct"/>
+            <class name="tests.TC22_AddToCartFromRecommendedItems"/>
+            <class name="tests.TC23_VerifyAddressDetailsInCheckoutPage"/>
+            <class name="tests.TC24_DownloadInvoiceAfterPurchaseOrder"/>
+            <class name="tests.TC25_VerifyScrollUpUsingArrowButton"/>
+            <class name="tests.TC26_VerifyScrollUpWithoutArrowButton"/>
+        </classes>
+    </test>
+</suite>
